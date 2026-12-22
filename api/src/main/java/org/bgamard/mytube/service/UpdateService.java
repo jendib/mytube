@@ -22,7 +22,7 @@ public class UpdateService {
     @Inject
     VideoService videoService;
 
-    @Scheduled(cron = "${mytube.update.cron:off}", identity = "update-job")
+    @Scheduled(cron = "${mytube.update.cron:off}", timeZone = "Europe/Paris", identity = "update-job")
     public void update() {
         Log.info("Starting update");
         List<Subscription> subscriptionList = new ArrayList<>();
