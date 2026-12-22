@@ -16,7 +16,7 @@
   "dependencies": {
     "@headlessui/vue": "^1.7.23",
     "@heroicons/vue": "^2.2.0",
-    "axios": "^1.15.2",
+    "axios": "^1.20.0",
     "pinia": "^3.0.4",
     "vue": "^3.5.33",
     "vue-router": "^5.0.6"
@@ -25,7 +25,7 @@
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/vite": "^4.2.4",
     "@vitejs/plugin-vue": "^6.0.6",
-    "@vitest/ui": "^5.0.0-beta.1",
+    "@vitest/ui": "^5.0.5",
     "@vue/test-utils": "^2.4.8",
     "autoprefixer": "^10.5.0",
     "eslint": "^9.39.4",
@@ -36,7 +36,7 @@
     "postcss": "^8.5.12",
     "prettier": "^3.8.3",
     "tailwindcss": "^4.2.2",
-    "vite": "^8.0.10",
-    "vitest": "^5.0.0-beta.1"
+    "vite": "^8.4.4",
+    "vitest": "^5.0.0-rc.2"
   }
 }
